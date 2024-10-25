@@ -70,3 +70,7 @@ mrbsetenv
 export SBNDATA_DIR=${wd}/${dirName}/srcs/sbndata/
 export FW_SEARCH_PATH=${SBNDATA_DIR}/Calorimetry/:${FW_SEARCH_PATH}
 ```
+
+# Running cafe script
+
+An example script is locate at `v09_75_03/srcs/sbnana/sbnana/SBNAna/icarus_gundam/MakeTree.C`
