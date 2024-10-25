@@ -74,3 +74,11 @@ export FW_SEARCH_PATH=${SBNDATA_DIR}/Calorimetry/:${FW_SEARCH_PATH}
 # Running cafe script
 
 An example script is locate at `v09_75_03/srcs/sbnana/sbnana/SBNAna/icarus_gundam/MakeTree.C`
+
+To run the script,
+
+```
+cafe -bq MakeTree.C
+```
+
+The script outputs a ROOT file with the Tree.
