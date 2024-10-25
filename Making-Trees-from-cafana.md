@@ -7,7 +7,9 @@ mkdir icarus_gundam
 cd icarus_gundam
 ```
 
-# Initial setups
+# Setup scripts
+
+## Initial setups
 
 Commands here is to create an initial sbnana directories with a baseline feature branches.
 
@@ -44,7 +46,7 @@ mrbsetenv
 mrb i -j4
 ```
 
-# Setup scripts for later
+## Setup scripts for later
 
 ```
 $ cat setup_for_analysis_v09_75_03.sh 
