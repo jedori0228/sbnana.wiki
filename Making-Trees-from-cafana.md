@@ -9,6 +9,8 @@ cd icarus_gundam
 
 # Initial setups
 
+Commands here is to create an initial sbnana directories with a baseline feature branches.
+
 ```
 $ cat setup_for_initiation_v09_75_03.sh 
 #!/bin/bash
@@ -36,4 +38,33 @@ LOCALSBNDATA=/pnfs/icarus/persistent/users/jskim/icarus_gundam/sbndata
 cp ${LOCALSBNDATA}/beamData/NuMIdata/* beamData/NuMIdata/
 mkdir -p anaData/NuMI
 cp ${LOCALSBNDATA}/anaData/NuMI/* anaData/NuMI/
+
+mrbsetenv
+# compile the initial package
+mrb i -j4
+```
+
+# Setup scripts for later
+
+```
+$ cat setup_for_analysis_v09_75_03.sh 
+#!/bin/bash
+
+## sbnana v09_75_03
+## sbnanaobj v09_21_03
+
+source /cvmfs/icarus.opensciencegrid.org/products/icarus/setup_icarus.sh
+
+wd=`pwd`
+
+dirName=v09_75_03
+cd ${dirName}
+source localProducts_larsoft_v09_75_03_e20_prof/setup
+
+#setup sam_web_client v3_3
+
+mrbsetenv
+
+export SBNDATA_DIR=${wd}/${dirName}/srcs/sbndata/
+export FW_SEARCH_PATH=${SBNDATA_DIR}/Calorimetry/:${FW_SEARCH_PATH}
 ```
